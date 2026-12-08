@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-07T18:44:57.772Z",
+        "reason": "spec explicitly required @fontsource-variable/inter-tight as the body typeface alongside Anton/JetBrains Mono; this is a deliberate stack choice from the original brief, not an AI-default fallback"
+      }
+    ]
+  }
+}
